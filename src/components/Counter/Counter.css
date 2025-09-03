@@ -1,0 +1,111 @@
+.container {
+    display: flex;
+}
+.bank {
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2em;
+    flex-direction: column;
+}
+.user {
+    font-weight: 500;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    word-spacing: 10px;
+}
+.balance {
+    font-size: 48px;
+    font-weight: 100;
+    color: #0fff0f;
+    text-shadow:  0 0 20px #0fff0f;
+}
+.balance span {
+    font-size: 0.5em;
+    color: #fff;
+    padding: 0 5px;
+}
+.btn_group {
+    display: flex;
+    gap: 2em;
+}
+.btn {
+    width: 200px;
+    height: 40px;
+    background: none;
+    border: 1px solid;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.btn:hover {
+    box-shadow: 0 0 10px;
+    transition: 0.3s;
+    scale: 1.05;
+}
+.plus {
+    color: #0fff0f;
+}
+.minus {
+    color: #f10;
+}
+.select_group {
+    display: flex;
+}
+.input {
+    width: 200px;
+    height: 30px;
+    background: none;
+    border: 1px solid #0ff;
+    color: #fff;
+    border-radius: 8px 0 0 8px;
+    text-align: center;
+    border-right: none;
+    font-size: 12px;
+    outline: none;
+    font-weight: 100;
+    font-family: inherit;
+}
+.input::placeholder {
+    color: #fff;
+}
+.select {
+    text-align: center;
+    background: none;
+    color: #0ff;
+    border: 1px solid #0ff ;
+    border-radius: 0 8px 8px 0;
+    outline: none;
+}
+.select > option {
+    background: #001;
+    height: 2em;
+}
+.history {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    align-items: center;
+    border-left: 1px solid #ff3;
+    padding: 2em;
+}
+.item {
+    border: 1px solid #0ff;
+    padding: 1em 2em;
+    font-size: 12px;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    gap: 1em;
+    text-align: center;
+    width: 80%; 
+    min-width: 700px;
+}
+.target {
+    flex-grow: 1;
+}
